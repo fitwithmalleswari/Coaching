@@ -190,5 +190,13 @@
       </div>
     </div>
   </footer>
+<script>
+  const topbar = document.querySelector(".topbar");
+  const toggleHeader = () => {
+    topbar.classList.toggle("scrolled", window.scrollY > 40);
+  };
+  toggleHeader();
+  window.addEventListener("scroll", toggleHeader, { passive: true });
+</script>
 </body>
 </html>
